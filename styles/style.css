@@ -1,0 +1,317 @@
+
+:root {
+    --primary-color: rgb(132, 14, 201);
+    --primary-color-darker: rgb(106, 11, 161);
+    --background-dark: rgb(34, 34, 34);
+    --background-light: rgb(50, 50, 50);
+    --text-primary: rgb(255, 255, 255);
+    --text-secondary: rgb(204, 204, 204);
+    --border-color: rgb(85, 85, 85);
+}
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background-dark);
+    color: var(--text-primary);
+    font-family: 'poppinsregular', sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;    
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color-darker);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+*/
+h1, h2, h3 {
+    font-family: 'poppinsmedium', sans-serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-weight: 200;
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-top: 2.5rem; 
+    margin-bottom: 1rem;
+}
+
+p {
+    line-height: 1.7; 
+    max-width: 60ch; 
+    font-family: 'poppinslight', sans-serif;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    margin-bottom: 3rem;
+}
+
+#title h1 {
+    transition: color 0.3s ease;
+}
+
+#title a:hover h1 {
+    color: var(--primary-color);
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 1.25rem;
+}
+
+header nav ul li a {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    padding-bottom: 0.5rem;
+    position: relative;
+}
+
+
+header nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+header nav ul li a:hover::after,
+header nav ul li a.active::after {
+    width: 100%;
+}
+
+header nav ul li a.active {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#contato-btn {
+    border: 2px solid var(--primary-color);
+    padding: 0.6rem 1rem;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+#contato-btn::after {
+    display: none;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column; 
+}
+
+
+.main-layout {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+.content-section {
+    width: 100%;
+}
+
+.profile-image-container {
+    flex-shrink: 0;
+}
+
+#profile-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(132, 14, 201, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#profile-pic:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(132, 14, 201, 0.5);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background-color: var(--background-light);
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+table th, table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+table th {
+    background-color: var(--primary-color);
+    font-family: 'poppinsmedium', sans-serif;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table tbody tr:hover {
+    background-color: var(--background-dark);
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--background-light);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+form label {
+    font-family: 'poppinsmedium', sans-serif;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+form input, form textarea, form select {
+    background-color: var(--background-dark);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.8rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    font-family: 'poppinslight', sans-serif;
+    font-size: 1rem;
+    width: 100%;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus, form textarea:focus, form select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(132, 14, 201, 0.3);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.radio-group label {
+    font-family: 'poppinslight', sans-serif;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 0.5rem;
+    transform: scale(1.1);
+    accent-color: var(--primary-color);
+}
+
+form input[type="submit"] {
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+    border: none;
+    padding: 1rem;
+    border-radius: 5px;
+    font-family: 'poppinsmedium', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--primary-color-darker);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; 
+    height: 0;
+    overflow: hidden;
+    margin: 2rem 0;
+    border-radius: 8px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+audio {
+    width: 100%;
+    margin-top: 1rem;
+}

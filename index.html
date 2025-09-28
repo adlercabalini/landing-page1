@@ -1,42 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>cabalinidev</title>
+    <title>Adler Cabalini - Desenvolvedor Web</title>
     <link rel="stylesheet" href="./styles/style.css">
     <link rel="stylesheet" href="./styles/fonts.css">
     <link rel="stylesheet" href="./styles/media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
     <header>
         <div id="title">
-           <a href="./index.html"><h1>Adler Cabalini</h1></a>
+            <a href="./index.html"><h1>Adler Cabalini</h1></a>
         </div>
-
-        <ul>
-            <a href="./início.html"><li>Início</li> </a>
-            <a href="./sobre.html"><li>Sobre</li> </a> 
-            <a href="./curriculo.html"><li>Currículo</li></a> 
-            <a href="./contato.html" id="contato-btn"><li>Contato</li></a>
-    </ul>
+        <nav>
+            <ul>
+                <li><a href="./index.html" class="active">Início</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
+                <li><a href="./servicos.html">Serviços</a></li>
+                <li><a href="./contato.html" id="contato-btn">Contato</a></li>
+            </ul>
+        </nav>
     </header>
     
-    <main>
-        <aside>
-            <h2>Escrever sobre mim</h2>
-            <h2>Escrever porque quero seguir na área</h2>
-            <p> Coisa aleatória</p>
-            <form>
-                <input type="text" placeholder="Nome">
-                <input type="email" placeholder="Email">
-                <input type="submit" placeholder="Enviar >">
-            </form>
-        </aside>
-
-        <article>
-           <img id="profile-pic" src="./components/images/WhatsApp Image 2025-09-26 at 20.32.27.jpeg" alt="minha-foto">
-        </article>
+    <main class="main-layout">
+        <section class="content-section">
+            <h2>Bem-vindo ao meu espaço digital.</h2>
+            <p>
+                Eu sou Adler Cabalini, um desenvolvedor web apaixonado por tecnologia e inovação. Este espaço foi criado para ser meu portfólio digital, onde você pode conhecer um pouco mais sobre minha jornada, minha visão de mundo e as soluções que eu crio.
+            </p>
+            <p>
+                Aqui, aprimoro minhas habilidades para transformar ideias em experiências web dinâmicas, intuitivas e eficientes. Sinta-se à vontade para explorar a navegação acima para conhecer meus projetos, os serviços que ofereço e, se tiver um projeto em mente ou alguma dúvida, entre em contato. Acredito que a tecnologia tem o poder de simplificar processos e impulsionar negócios, e estou sempre pronto para novos desafios.
+            </p>
+            
+            <div id="habilidades-secao">
+                <h3>Minhas Habilidades</h3>
+                <ul>
+                    <li>Desenvolvimento Front-end com HTML e CSS</li>
+                    <li>Design de interfaces (UI)</li>
+                    <li>Experiência do Usuário (UX)</li>
+                </ul>
+            </div>
+        </section>
+        
+        <div class="profile-image-container">
+           <img id="profile-pic" src="./components/images/WhatsApp Image 2025-09-26 at 20.32.27.jpeg" alt="Foto de perfil de Adler Cabalini, sorrindo.">
+        </div>
     </main>
 </body>
 </html>
